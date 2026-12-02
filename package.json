@@ -1,0 +1,16 @@
+{
+  "name": "apprendre-php",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "busboy": "^1.6.0"
+  }
+}
